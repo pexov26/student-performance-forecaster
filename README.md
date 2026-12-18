@@ -29,3 +29,22 @@ If you want to run this project locally, follow these steps:
 ```bash
 git clone [https://github.com/pexov26/DA_PROJECTS.git](https://github.com/pexov26/DA_PROJECTS.git)
 cd DA_PROJECTS/STUDENT_PERFORMANCE_FORECASTER
+
+---
+
+## 📦 Included Project: Student Productivity Analysis
+
+This repository also includes the **Student Productivity Analysis** project (infused with preserved commit history) in [`student-productivity-analysis/`](./student-productivity-analysis/).
+
+- **Project README:** [`student-productivity-analysis/README.md`](./student-productivity-analysis/README.md)
+- **Notebook:** [`student-productivity-analysis/notebooks/analysis.ipynb`](./student-productivity-analysis/notebooks/analysis.ipynb)
+- **Dataset (local placement expected):** `student-productivity-analysis/data/student_productivity_distraction_dataset_20000.csv`
+
+### Productivity Analysis Summary
+- **Overview:** Analyzes the impact of study habits, distractions, and lifestyle factors on student productivity using data analysis techniques.
+- **Objectives:** Understand study/sleep relationship, analyze distraction impact, identify key productivity factors, and segment students by performance.
+- **Tools:** Python, Pandas, Seaborn, Matplotlib.
+- **Key Insights:** Study hours strongly improve productivity; high distraction reduces productivity; focus and sleep positively influence performance; high performers show disciplined behavior patterns.
+- **Note:** The dataset is not included in the repository due to size (place it inside `student-productivity-analysis/data/` if running locally).
+
+> The original Student Productivity Analysis README is preserved at `student-productivity-analysis/README.md` (unchanged).
