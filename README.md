@@ -1,8 +1,8 @@
 # 🎓 Student Performance Forecaster
 
-[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://daprojects-nfg8dch3y5tobk2jxzqyqw.streamlit.app/)
+[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://student-performance-forecaster-fp79egyyurnuldzz828xye.streamlit.app/)
 
-**Live Demo:** [Click here to view the dashboard](https://daprojects-nfg8dch3y5tobk2jxzqyqw.streamlit.app/)
+**Live Demo:** [Click here to view the dashboard](https://student-performance-forecaster-fp79egyyurnuldzz828xye.streamlit.app/)
 
 ## 📌 Project Overview
 The Student Performance Forecaster is an interactive, end-to-end **Machine Learning + Streamlit** web application that predicts a student's exam score from daily lifestyle inputs. It combines real-time inference, performance tiering, attendance/eligibility signals, and exploratory dashboards over a synthetic dataset of **30,000 student records**.
