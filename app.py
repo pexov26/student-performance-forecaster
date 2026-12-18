@@ -44,7 +44,15 @@ df = load_and_prep_data()
 # Build absolute path for the model too, just to be safe!
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 MODEL_PATH = os.path.join(BASE_DIR, "models", "student_rf_model.pkl")
-model = load_forecasting_model(MODEL_PATH)
+
+
+@st.cache_resource
+def get_cached_model(model_path):
+    """Load/train once per session to avoid repeated work on every rerun."""
+    return load_forecasting_model(model_path)
+
+
+model = get_cached_model(MODEL_PATH)
 
 st.title("🎓 Student Performance Forecaster")
 
