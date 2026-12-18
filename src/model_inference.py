@@ -1,6 +1,5 @@
 import pandas as pd
 import joblib
-import streamlit as st
 
 @st.cache_resource
 def load_forecasting_model(model_path):

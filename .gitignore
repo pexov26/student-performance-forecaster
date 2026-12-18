@@ -19,7 +19,3 @@ ENV/
 
 # Jupyter Notebook
 .ipynb_checkpoints/
-
-# Data and Models
-data/*.csv
-models/*.pkl
